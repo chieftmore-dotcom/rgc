@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Worship Ministry",
+        "description": "Leading the church in praise and worship.",
+        "id": 1
+    },
+    {
+        "name": "Youth Ministry",
+        "description": "Equipping young people with truth and purpose.",
+        "id": 2
+    },
+    {
+        "name": "Evangelism Ministry",
+        "description": "Taking the Gospel to communities and nations.",
+        "id": 3
+    },
+    {
+        "id": 4,
+        "name": "men",
+        "description": "equipping men"
+    }
+]

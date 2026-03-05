@@ -1,0 +1,17 @@
+[
+    {
+        "title": "Community Food Support",
+        "description": "Monthly support to vulnerable families.",
+        "id": 1
+    },
+    {
+        "title": "Church Planting",
+        "description": "Supporting new local fellowships.",
+        "id": 2
+    },
+    {
+        "title": "Leadership Training",
+        "description": "Raising workers for ministry.",
+        "id": 3
+    }
+]
